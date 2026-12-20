@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Savanna Table - Enjoy exceptional dining, fresh ingredients and memorable African-inspired cuisine.">
+<title>Savanna Table | Taste the Experience</title>
+
+<style>
+:root {
+  --dark: #17231c;
+  --green: #294c35;
+  --gold: #d6a64c;
+  --cream: #f8f4eb;
+  --white: #ffffff;
+  --text: #333333;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.6;
+}
+header {
+  background:var(--dark);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo {font-size:25px;font-weight:bold;color:var(--gold)}
+nav {display:flex;gap:18px;flex-wrap:wrap}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:var(--gold)}
+.hero {
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  padding:70px 8%;
+  background:
+  linear-gradient(90deg,rgba(10,20,13,.88),rgba(10,20,13,.2)),
+  url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color:white;
+}
+.hero-content {max-width:620px}
+.hero h1 {font-size:clamp(42px,7vw,72px);line-height:1.1;margin-bottom:20px}
+.hero p {font-size:18px;margin-bottom:28px}
+.button {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--dark);
+  padding:13px 25px;
+  border-radius:4px;
+  text-decoration:none;
+  font-weight:bold;
+  border:none;
+  cursor:pointer;
+}
+.button:hover {background:#efc66e}
+section {padding:75px 8%}
+.section-heading {text-align:center;margin-bottom:38px}
+.section-heading h2 {font-size:35px;color:var(--green)}
+.section-heading p {color:#777;margin-top:8px}
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.about-grid img {
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  border-radius:8px;
+}
+.about-text h2 {font-size:34px;color:var(--green);margin-bottom:15px}
+.menu-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.menu-card {
+  background:white;
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 4px 18px rgba(0,0,0,.07);
+}
+.menu-card img {width:100%;height:210px;object-fit:cover}
+.menu-info {padding:20px}
+.menu-info h3 {color:var(--green);margin-bottom:7px}
+.price {color:#a87520;font-weight:bold;margin-top:10px}
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+.gallery-grid img {
+  width:100%;height:230px;object-fit:cover;border-radius:6px;
+}
+.reservation {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+}
+.reservation h2 {color:var(--gold);font-size:34px}
+.reservation form {
+  max-width:650px;
+  margin:30px auto 0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+input,select,textarea {
+  width:100%;
+  padding:14px;
+  border:1px solid #ddd;
+  border-radius:4px;
+  font-size:15px;
+}
+textarea {grid-column:1/-1;min-height:100px}
+.reservation button {grid-column:1/-1}
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  text-align:center;
+}
+.contact-box {
+  background:white;
+  padding:25px;
+  border-radius:8px;
+}
+.contact-box h3 {color:var(--green);margin-bottom:10px}
+footer {
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+}
+footer strong {color:var(--gold)}
+footer a {color:var(--gold)}
+@media(max-width:800px) {
+  .menu-grid {grid-template-columns:repeat(2,1fr)}
+  .about-grid {grid-template-columns:1fr}
+  .contact-grid {grid-template-columns:1fr}
+}
+@media(max-width:550px) {
+  header {justify-content:center;text-align:center}
+  nav {justify-content:center}
+  .hero {min-height:480px;padding:55px 7%}
+  section {padding:55px 6%}
+  .menu-grid,.gallery-grid {grid-template-columns:1fr}
+  .reservation form {grid-template-columns:1fr}
+  textarea,.reservation button {grid-column:1}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SAVANNA TABLE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reservation">Reservations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Good Food.<br>Beautiful Moments.</h1>
+    <p>Discover delicious flavours, warm hospitality and unforgettable dining experiences at Savanna Table.</p>
+    <a class="button" href="#menu">Explore Our Menu</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-grid">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant dining">
+    <div class="about-text">
+      <h2>Welcome to Savanna Table</h2>
+      <p>We believe great food brings people together. Our restaurant combines carefully selected ingredients, creative cooking and welcoming hospitality.</p>
+      <p>Whether you are joining us for lunch, dinner or a special celebration, we want every visit to be memorable.</p>
+      <br>
+      <a class="button" href="#contact">Find Us</a>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="section-heading">
+    <h2>Our Signature Menu</h2>
+    <p>A selection of dishes prepared with care.</p>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=85" alt="Fresh salad">
+      <div class="menu-info">
+        <h3>Garden Fresh Salad</h3>
+        <p>Fresh vegetables with a delicious house dressing.</p>
+        <div class="price">KSh 650</div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled meat">
+      <div class="menu-info">
+        <h3>Grilled Special</h3>
+        <p>Expertly grilled meat with a choice of sides.</p>
+        <div class="price">KSh 1,200</div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Pasta dish">
+      <div class="menu-info">
+        <h3>Classic Pasta</h3>
+        <p>Rich flavours and a freshly prepared sauce.</p>
+        <div class="price">KSh 850</div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Pizza">
+      <div class="menu-info">
+        <h3>House Pizza</h3>
+        <p>Freshly baked with delicious toppings.</p>
+        <div class="price">KSh 1,000</div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85" alt="Dessert">
+      <div class="menu-info">
+        <h3>Sweet Dessert</h3>
+        <p>A delightful finish to your dining experience.</p>
+        <div class="price">KSh 450</div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=800&q=85" alt="Fresh drink">
+      <div class="menu-info">
+        <h3>Fresh Refreshment</h3>
+        <p>Refreshing drinks made for every occasion.</p>
+        <div class="price">KSh 300</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-heading">
+    <h2>Our Gallery</h2>
+    <p>A glimpse of the dining experience.</p>
+  </div>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85" alt="Restaurant interior">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85" alt="Restaurant meal">
+    <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=800&q=85" alt="Fine dining">
+  </div>
+</section>
+
+<section class="reservation" id="reservation">
+  <h2>Reserve Your Table</h2>
+  <p>Planning a visit? Send us your reservation request.</p>
+
+  <form id="bookingForm">
+    <input type="text" id="guestName" placeholder="Your full name" required>
+    <input type="email" id="guestEmail" placeholder="Your email address" required>
+    <input type="date" id="bookingDate" required>
+    <select id="guestCount" required>
+      <option value="">Number of guests</option>
+      <option>1 Guest</option>
+      <option>2 Guests</option>
+      <option>3 Guests</option>
+      <option>4 Guests</option>
+      <option>5+ Guests</option>
+    </select>
+    <textarea id="guestMessage" placeholder="Special requests (optional)"></textarea>
+    <button type="submit" class="button">Request Reservation</button>
+  </form>
+  <p id="bookingMessage" style="margin-top:15px"></p>
+</section>
+
+<section id="contact">
+  <div class="section-heading">
+    <h2>Get In Touch</h2>
+    <p>We would love to welcome you.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-box">
+      <h3>Our Location</h3>
+      <p>Your Restaurant Address</p>
+      <p>Kenya</p>
+    </div>
+    <div class="contact-box">
+      <h3>Call Us</h3>
+      <p>+254 700 000 000</p>
+    </div>
+    <div class="contact-box">
+      <h3>Email Us</h3>
+      <p>hello@example.com</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><strong>SAVANNA TABLE</strong></p>
+  <p>Good Food. Beautiful Moments.</p>
+  <p>Website template created by <strong>Jacob P</strong>.</p>
+  <p>© 2026 Savanna Table. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("guestName").value;
+  const email = document.getElementById("guestEmail").value;
+  const date = document.getElementById("bookingDate").value;
+  const guests = document.getElementById("guestCount").value;
+  const message = document.getElementById("guestMessage").value;
+
+  const whatsappNumber = "254700000000";
+  const text = "Hello Savanna Table! I would like to request a reservation.%0AName: "
+    + encodeURIComponent(name)
+    + "%0AEmail: " + encodeURIComponent(email)
+    + "%0ADate: " + encodeURIComponent(date)
+    + "%0AGuests: " + encodeURIComponent(guests)
+    + "%0ASpecial requests: " + encodeURIComponent(message);
+
+  window.open("https://wa.me/" + whatsappNumber + "?text=" + text, "_blank");
+});
+</script>
+
+</body>
+</html>
